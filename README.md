@@ -1,10 +1,7 @@
-> [!IMPORTANT]
-> Changes (fixes) on this branch (dev) are made after the submission period of the bevy jam ended. Please ignore them!
-
 # The Alchemist Assistant
 
 ... is a game created by @faervan and @lbirkert in 9 Days
-for the Bevy Game Jam 2026.
+for the Bevy Game Jam 8 (2nd Bevy Game Jam of 2026).
 
 ## Screenshots
 
